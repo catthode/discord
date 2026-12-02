@@ -1,5 +1,12 @@
 {
   "name": "Discord",
-  "icon": "fa-brands fa-discord",
-  "description": "Warm OLED theme for Discord through Vencord and BetterDiscord."
+  "description": "Portable true-black CSS theme for both Vencord and BetterDiscord.",
+  "keywords": "discord vencord betterdiscord chat theme css",
+  "icon": {
+    "glyph": "D"
+  },
+  "install": {
+    "text": "Download catthode.theme.css",
+    "copy": "https://raw.githubusercontent.com/catthode/discord/main/catthode.theme.css"
+  }
 }
